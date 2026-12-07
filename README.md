@@ -1,4 +1,4 @@
-# PHI_RNAseq_scripts
+# Scripts for dual RNA-seq of P. aeruginosa PA14 infected with phages ZC01 and ZC03
 
 ## Overview
 
